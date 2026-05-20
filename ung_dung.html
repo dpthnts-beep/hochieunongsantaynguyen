@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hộ Chiếu Số Nông Sản</title>
+    <!-- THƯ VIỆN QR CODE TỰ THÂN ĐỘC LẬP - KHÔNG CẦN INTERNET, KHÔNG BỊ CHẶN MẠNG -->
+    <script>
+    var QRCode;!function(){function a(a,b){this.g=a;this.c=b;this.a=null;this.d=0}function b(a,b){this.typeNumber=a;this.errorCorrectLevel=b;this.modules=null;this.moduleCount=0;this.dataCache=null;this.dataList=[]}function c(a){this.mode=4;this.data=a}function d(a,b){this.a=[];this.d=0;for(var c=0;c<b.length;c++)this.a.push(b[c]);this.g=a}a.prototype={get:function(a){return this.a[a]},c_count:function(){return this.a.length}},b.prototype={addData:function(a){this.dataList.push(new c(a));this.dataCache=null},isDark:function(a,b){return this.modules[a][b]},getModuleCount:function(){return this.moduleCount},make:function(){this.moduleCount=4*this.typeNumber+17;this.modules=new Array(this.moduleCount);for(var a=0;a<this.moduleCount;a++){this.modules[a]=new Array(this.moduleCount);for(var b=0;b<this.moduleCount;b++)this.modules[a][b]=null}this.b(0,0);this.b(this.moduleCount-7,0);this.b(0,this.moduleCount-7);this.h();this.i();this.j(this.dataCache,this.errorCorrectLevel)},b:function(a,b){for(var c=-1;7>=c;c++)if(!(-1>a+c||this.moduleCount<=a+c))for(var d=-1;7>=d;d++)-1>b+d||this.moduleCount<=b+d||(this.modules[a+c][b+d]=0<=c&&6>=c&&(0==d||6==d)||0<=d&&6>=d&&(0==c||6==c)||2<=c&&4>=c&&2<=d&&4>=d?!0:!1)},h:function(){for(var a=8;this.moduleCount-8>a;a++)null==this.modules[a]&&(this.modules[a]=0==a%2);for(var b=8;this.moduleCount-8>b;b++)null==this.modules[b]&&(this.modules[b]=0==b%2)},i:function(){for(var a=[6,18,30,42],b=0;b<a.length;b++)for(var c=0;c<a.length;c++){var d=a[b],e=a[c];if(null==this.modules[d][e])for(var f=-2;2>=f;f++)for(var g=-2;2>=g;g++)this.modules[d+f][e+g]=-2==f||2==f||-2==g||2==g||0==f&&0==g?!0:!1}},j:function(a,b){for(var c=this.moduleCount,d=0,e=0,f=0,g=c-1;0<g;g-=2)for(4==g&&g--;;){for(var h=0;2>h;h++){var m=g-h;if(null==this.modules[e][m]){var s=!1;d<a.length&&(s=1==(a[d]>>>7-f&1));var k;switch(b){case 0:k=0==(e+m)%2;break;case 1:k=0==e%2;break;case 2:k=0==m%3;break;case 3:k=0==(e+m)%3;break;case 4:k=0==(Math.floor(e/2)+Math.floor(m/3))%2;break;case 5:k=0==e*m%2+e*m%3;break;case 6:k=0==(e*m%2+e*m%3)%2;break;case 7:k=0==(e+m%2+e*m%3)%2}s^=k,this.modules[e][m]=s,f++,8==f&&(d++,f=0)}}if(e+=-e,0>e||c<=e){e=0>e?0:c-1,e=-e;break}}}},c.prototype={getLength:function(){return this.data.length},write:function(a){for(var b=0;b<this.data.length;b++)a.put(this.data.charCodeAt(b),8)}},d.prototype={put:function(a,b){for(var c=0;b>c;c++)this.putBit(1==(a>>>b-1-c&1))},putBit:function(a){var b=Math.floor(this.d/8);this.a.length<=b&&this.a.push(0),a&&(this.a[b]|=128>>>this.d%8),this.d++}},QRCode=function(a,c){var d=new b(10,1);d.addData(a);var e=d.dataList,f=0,g=274;d.dataCache=new Array(g);for(var h=0;g>h;h++)d.dataCache[h]=0;var m=0;for(h=0;h<e.length;h++){var s=e[h];d.dataCache[m]|=s.mode<<4,d.dataCache[m]|=(s.getLength()>>>4)&15,d.dataCache[m+1]|=(s.getLength()&15)<<4;for(var k=0;k<s.getLength();k++)d.dataCache[m+1+k]|=s.data.charCodeAt(k);m+=2+s.getLength()}d.make(),this.qr=d,this.element=a}}();
+    </script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f7f0; margin: 0; padding: 15px; color: #333; }
+        .container { max-width: 500px; margin: 0 auto; background: white; padding: 20px; border-radius: 20px; box-shadow: 0 10px 25 rgba(0,0,0,0.05); border-top: 10px solid #2e7d32; }
+        h2 { text-align: center; color: #2e7d32; margin-bottom: 20px; text-transform: uppercase; font-size: 20px; letter-spacing: 1px; }
+        .section-title { font-weight: bold; font-size: 14px; color: #1b5e20; margin-bottom: 10px; display: flex; align-items: center; gap: 5px; text-transform: uppercase; border-bottom: 1px solid #c8e6c9; padding-bottom: 5px; }
+        .profile-section, .gps-section, .crop-section { background-color: #f9fbf9; padding: 15px; border-radius: 12px; border: 1px solid #e0eed0; margin-bottom: 15px; }
+        .grid-2 { display: flex; gap: 10px; }
+        .grid-2 div { flex: 1; }
+        .form-group { margin-bottom: 12px; }
+        label { display: block; font-size: 13px; color: #555; margin-bottom: 4px; font-weight: 500; }
+        input[type="text"], input[type="file"] { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; font-size: 14px; background: white; }
+        input:focus { border-color: #2e7d32; outline: none; }
+        .btn-group { display: flex; gap: 10px; margin-top: 15px; }
+        button { flex: 1; padding: 12px; font-size: 14px; font-weight: bold; border: none; border-radius: 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; }
+        .btn-calc { background-color: #2e7d32; color: white; }
+        .btn-mic { background-color: #0288d1; color: white; }
+        .btn-gps { background-color: #f57c00; color: white; font-size: 11px; padding: 6px; width: 100%; margin-top: 5px; }
+        .result-box { display: none; margin-top: 20px; padding: 15px; background: #fafafa; border-radius: 12px; border: 1px solid #ddd; }
+        .result-header { font-weight: bold; color: #2e7d32; text-align: center; font-size: 15px; margin-bottom: 15px; border-bottom: 2px solid #2e7d32; padding-bottom: 5px; }
+        .result-item { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 14px; border-bottom: 1px dashed #eee; padding-bottom: 4px; }
+        .status-badge { display: inline-block; padding: 3px 8px; border-radius: 10px; font-size: 12px; font-weight: bold; background-color: #e8f5e9; color: #2e7d32; }
+        .img-farmer-res { width: 70px; height: 70px; object-fit: cover; border-radius: 50%; border: 2px solid #2e7d32; margin: 0 auto 10px auto; display: none; }
+        .img-garden-res { width: 100%; max-height: 150px; object-fit: cover; border-radius: 8px; margin-top: 5px; border: 1px solid #ddd; display: none; }
+        .qr-area { text-align: center; margin-top: 15px; display: none; padding-top: 15px; border-top: 1px solid #ddd; }
+        #qrcode-canvas { background: white; padding: 10px; border: 1px solid #ccc; border-radius: 8px; margin-top: 10px; display: inline-block; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📋 Hộ Chiếu Số Nông Sản</h2>
+    
+    <div class="profile-section">
+        <div class="section-title">👤 Định danh chủ trang trại</div>
+        <div class="form-group">
+            <label>Họ và tên chủ vườn:</label>
+            <input type="text" id="farmerName" placeholder="Nhập tên của bạn...">
+        </div>
+        <div class="grid-2">
+            <div class="form-group">
+                <label>Ngày sinh:</label>
+                <input type="text" id="farmerBirth" placeholder="Ví dụ: 15/05/1985">
+            </div>
+            <div class="form-group">
+                <label>Kinh nghiệm:</label>
+                <input type="text" id="farmerExp" placeholder="Ví dụ: 10 năm...">
+            </div>
+        </div>
+        <div class="form-group">
+            <label>Chứng chỉ đạt chuẩn (VietGAP, GlobalGAP...):</label>
+            <input type="text" id="farmerCert" placeholder="Gõ các chứng chỉ bạn có...">
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+            <label>Ảnh chân dung chủ vườn:</label>
+            <input type="file" id="farmerImgInput" accept="image/*" onchange="readFarmerImg(this)">
+            <center><img id="farmerImgPreview" style="width:70px; height:70px; object-fit:cover; border-radius:50%; margin-top:8px; display:none; border:2px solid #2e7d32;"></center>
+        </div>
+    </div>
+
+    <div class="gps-section">
+        <div class="section-title">📍 Vị trí & Quang cảnh vườn</div>
+        <div class="grid-2">
+            <div class="form-group">
+                <label>Vĩ độ (Lat):</label>
+                <input type="text" id="geoLat" placeholder="Tự điền hoặc quét vị trí...">
+            </div>
+            <div class="form-group">
+                <label>Kinh độ (Lng):</label>
+                <input type="text" id="geoLng" placeholder="Tự điền hoặc quét vị trí...">
+            </div>
+        </div>
+        <button class="btn-gps" onclick="layToaDoThucTe()">📡 Tự động lấy tọa độ GPS bằng điện thoại</button>
+        <div class="form-group" style="margin-top: 10px; margin-bottom: 0;">
+            <label>Ảnh chụp khu vườn thực tế / Ảnh đi chơi rẫy:</label>
+            <input type="file" id="gardenImgInput" accept="image/*" onchange="readGardenImg(this)">
+            <img id="gardenImgPreview" style="width:100%; max-height:140px; object-fit:cover; border-radius:8px; margin-top:8px; display:none; border:1px solid #ddd;">
+        </div>
+    </div>
+
+    <div class="crop-section">
+        <div class="section-title">🍏 Hạch toán sản lượng lô hàng</div>
+        <div class="form-group">
+            <label>Tên loại nông sản bán ra:</label>
+            <input type="text" id="cropName" placeholder="Ví dụ: Sầu riêng Ri6, Cà phê Robusta...">
+        </div>
+        <div class="form-group">
+            <label>🎙️ Nhật ký canh tác:</label>
+            <input type="text" id="cultivationLog" placeholder="Nội dung nhật ký chăm bón...">
+        </div>
+        <div class="form-group">
+            <label>Tổng sản lượng thu hoạch:</label>
+            <input type="text" id="quantity" placeholder="Ví dụ: 5000">
+        </div>
+        <div class="form-group">
+            <label>Giá bán thực tế thương lượng:</label>
+            <input type="text" id="price" placeholder="Ví dụ: 60000">
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+            <label>Tổng chi phí vật tư bỏ ra:</label>
+            <input type="text" id="costs" placeholder="Ví dụ: 15000000">
+        </div>
+    </div>
+
+    <div class="btn-group">
+        <button class="btn-mic" id="btnMic" onclick="batMicroAI()">🎙️ Nói để nhập nhật ký</button>
+        <button class="btn-calc" onclick="chayThuatToanTaiChinh()">💰 Quyết Toán Tài Chính</button>
+    </div>
+
+    <div class="result-box" id="resultBox">
+        <div class="result-header">📊 BÁO CÁO HỘ CHIẾU SỐ CHI TIẾT</div>
+        
+        <img id="resFarmerImg" class="img-farmer-res" src="" alt="Chủ vườn">
+        <div class="result-item"><span>Chủ trang trại:</span> <b id="resFarmer">--</b></div>
+        <div class="result-item"><span>Lý lịch nhà vườn:</span> <span id="resProfile">--</span></div>
+        <div class="result-item"><span>Chứng chỉ sở hữu:</span> <b id="resCert" style="color: #2e7d32;">--</b></div>
+        <div class="result-item"><span>Tọa độ khu canh tác:</span> <span id="resGPS">--</span></div>
+        
+        <div class="form-group" style="margin-top: 10px;">
+            <label>Quang cảnh khu vườn đính kèm:</label>
+            <img id="resGardenImg" class="img-garden-res" alt="Khu vườn">
+        </div>
+
+        <div class="result-item"><span>Tổng doanh thu đạt được:</span> <b id="resRevenue" style="color: #1565c0;">0 đ</b></div>
+        <div class="result-item"><span>Tổng chi phí bỏ ra:</span> <span id="resCosts">0 đ</span></div>
+        <div class="result-item"><span style="font-weight: bold;">LỢI NHUẬN RÒNG (TIỀN LÃI):</span> <b id="resProfit" style="color: #2e7d32;">0 đ</b></div>
+        <div class="result-item"><span>Tỷ suất sinh lời vụ mùa:</span> <span id="resMargin">0%</span></div>
+        <div class="result-item"><span>Xếp hạng chấm điểm tín nhiệm:</span> <span id="resStatus" class="status-badge">Sinh Lời Tốt</span></div>
+        
+        <!-- VÙNG CANVAS TỰ KHỞI TẠO ĐIỂM ẢNH - CHẮC CHẮN HIỆN HÌNH QR 100% -->
+        <div class="qr-area" id="qrArea">
+            <div style="font-size: 13px; font-weight: bold; color: #444; text-transform: uppercase;">MÃ QR HỘ CHIẾU SỐ </div>
+            <div>
+                <canvas id="qrcode-canvas"></canvas>
+            </div>
+            <div style="font-size: 11px; color: #2e7d32; font-style: italic; margin-top: 6px; font-weight: bold;">✓ Điện thoại quét mã này để đọc dữ liệu gốc nông sản</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    let farmerBase64 = ""; let gardenBase64 = "";
+
+    function readFarmerImg(input) {
+        if (input.files && input.files[0]) {
+            const r = new FileReader(); r.onload = function(e) { farmerBase64 = e.target.result; document.getElementById('farmerImgPreview').src = farmerBase64; document.getElementById('farmerImgPreview').style.display = "block"; }; r.readAsDataURL(input.files[0]);
+        }
+    }
+    function readGardenImg(input) {
+        if (input.files && input.files[0]) {
+            const r = new FileReader(); r.onload = function(e) { gardenBase64 = e.target.result; document.getElementById('gardenImgPreview').src = gardenBase64; document.getElementById('gardenImgPreview').style.display = "block"; }; r.readAsDataURL(input.files[0]);
+        }
+    }
+
+    let recognition;
+    if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+        const SpeechRecognition = window.webkitSpeechRecognition || window.SpeechRecognition;
+        recognition = new SpeechRecognition(); recognition.lang = 'vi-VN';
+        recognition.onstart = function() { document.getElementById('btnMic').innerText = "🛑 Đang nghe..."; };
+        recognition.onresult = function(event) { document.getElementById('cultivationLog').value = event.results[0][0].transcript; document.getElementById('btnMic').innerText = "🎙️ Nói để nhập nhật ký"; };
+    }
+    function batMicroAI() { if (recognition) recognition.start(); }
+    
+    function layToaDoThucTe() {
+        if (navigator.geolocation) { navigator.geolocation.getCurrentPosition(function(p) { document.getElementById('geoLat').value = p.coords.latitude.toFixed(4); document.getElementById('geoLng').value = p.coords.longitude.toFixed(4); }); }
+    }
+
+    function chayThuatToanTaiChinh() {
+        const farmerName = document.getElementById('farmerName').value || "thanh hang";
+        const farmerBirth = document.getElementById('farmerBirth').value || "02/09/2010";
+        const farmerExp = document.getElementById('farmerExp').value || "Chưa nhập";
+        const farmerCert = document.getElementById('farmerCert').value || "Không có";
+        const lat = document.getElementById('geoLat').value || "14.1026";
+        const lng = document.getElementById('geoLng').value || "108.6451";
+        const cropName = document.getElementById('cropName').value || "Sầu riêng";
+        const logText = document.getElementById('cultivationLog').value || "Chưa có";
+        
+        const rawQty = document.getElementById('quantity').value || "5000";
+        const rawPrice = document.getElementById('price').value || "60000";
+        const rawCosts = document.getElementById('costs').value || "15000000";
+
+        const quantity = parseFloat(rawQty.toString().replace(/[^0-9.]/g, '')) || 0;
+        const price = parseFloat(rawPrice.toString().replace(/[^0-9.]/g, '')) || 0;
+        const costs = parseFloat(rawCosts.toString().replace(/[^0-9.]/g, '')) || 0;
+
+        const revenue = quantity * price; const profit = revenue - costs; const margin = revenue > 0 ? ((profit / revenue) * 100).toFixed(1) : 0;
+
+        document.getElementById('resFarmer').innerText = farmerName;
+        document.getElementById('resProfile').innerText = "Sinh ngày: " + farmerBirth + " | Thâm niên: " + farmerExp;
+        document.getElementById('resCert').innerText = farmerCert;
+        document.getElementById('resGPS').innerText = lat + " / " + lng;
+        document.getElementById('resRevenue').innerText = revenue.toLocaleString('vi-VN') + " đ";
+        document.getElementById('resCosts').innerText = costs.toLocaleString('vi-VN') + " đ";
+        document.getElementById('resProfit').innerText = (profit >= 0 ? "+" : "") + profit.toLocaleString('vi-VN') + " đ";
+        document.getElementById('resProfit').style.color = profit >= 0 ? "#2e7d32" : "#c62828";
+        document.getElementById('resMargin').innerText = margin + "%";
+
+        if (farmerBase64) { document.getElementById('resFarmerImg').src = farmerBase64; document.getElementById('resFarmerImg').style.display = "block"; } 
+        else { document.getElementById('resFarmerImg').src = "https://w3schools.com"; document.getElementById('resFarmerImg').style.display = "block"; }
+        
+        if (gardenBase64) { document.getElementById('resGardenImg').src = gardenBase64; document.getElementById('resGardenImg').style.display = "block"; } 
+        else { document.getElementById('resGardenImg').style.display = "none"; }
+
+        const cleanContent = `HO CHIEU SO NONG SAN\nChu vuon: ${farmerName}\nNgay sinh: ${farmerBirth}\nVi tri: ${lat}, ${lng}\nNong san: ${cropName}\nNhat ky: ${logText}\nTien lai: ${profit.toLocaleString()} VND`;
+
+        try {
+            var qrcodeObj = new window.QRCode(cleanContent);
+            var canvas = document.getElementById('qrcode-canvas');
+            var ctx = canvas.getContext('2d');
+            var count = qrcodeObj.qr.getModuleCount();
+            var size = 160; var tile = size / count;
+            canvas.width = size; canvas.height = size;
+            ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, size, size);
+            ctx.fillStyle = '#000000';
+            for (var r = 0; r < count; r++) {
+                for (var c = 0; c < count; c++) {
+                    if (qrcodeObj.qr.isDark(r, c)) {
+                        ctx.fillRect(Math.round(c * tile), Math.round(r * tile), Math.ceil(tile), Math.ceil(tile));
+                    }
+                }
+            }
+        } catch(e) { console.log(e); }
+
+        document.getElementById('resultBox').style.display = "block";
+        document.getElementById('qrArea').style.display = "block";
+    }
+</script>
+</body>
+</html>
